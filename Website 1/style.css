@@ -1,0 +1,98 @@
+:root{
+  --accent: #f04536;
+  --text: #222;
+  --muted: #666;
+  --bg: #fff;
+  --container: 1100px;
+  font-family: 'Poppins', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%; margin:0; background:var(--bg); color:var(--text); -webkit-font-smoothing:antialiased}
+.site-header{
+  max-width:var(--container); margin:20px auto; display:flex; align-items:center; justify-content:space-between; padding:0 20px;
+}
+.logo{display:flex; align-items:center; gap:10px; font-weight:700; letter-spacing:1px}
+.logo-box{width:34px;height:34px;border-radius:6px;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+
+.top-nav a{margin-left:18px; text-decoration:none; color:var(--text); font-weight:500; opacity:0.85}
+.top-nav a:hover{opacity:1}
+
+
+.h1{
+     margin-left: 200px;
+     margin-top: 100px;
+}
+.lead{
+      margin-left: 200px;
+     
+
+}
+.btn-register{
+    margin-left: 200px;
+  display:inline-block; padding:14px 22px; background:var(--accent); color:#fff; border-radius:10px;
+  text-decoration:none; font-weight:600; box-shadow:0 6px 16px rgba(240,69,54,0.12);
+  
+}
+
+.img{
+    height: 350px;
+    width: 350px;
+    margin-left: 900px;
+    margin-top: -20%;
+    border-radius: 50px;
+}
+.about-left{
+margin-left: 200px;
+
+}
+.date-text{
+    margin-left: 900px;
+    margin-top: -8%;
+}
+
+.heading{
+margin-top: 100px;
+margin-left: 200px;
+
+}
+
+.list{
+margin-left: 200px;
+}
+
+.img1{
+
+    height: 250px;
+    width: 250px;
+    margin-left: 600px;
+    margin-top: -20%;
+border-radius: 50px;
+}
+
+.h4{
+   margin-top: 100px; 
+   
+} 
+@media only screen and (max-width: 800px) {
+  .top-nav a{
+    position: absolute;
+    top: 70px;
+    left: 0;
+    background: #333;
+    width: 100%;
+    overflow: hidden;
+    transition: max-height 0.5s;
+  }
+  .top-nav a:hover {
+    display: block;
+    margin: 10px 50px;
+  }
+  nav ul li a {
+    color: #fff;
+  }
+  .img {
+    display: block;
+    cursor: pointer;
+  }
+}
